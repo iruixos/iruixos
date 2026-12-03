@@ -2,6 +2,14 @@
 
 Minecraft server plugins focused on practical quality-of-life improvements, thoughtful gameplay mechanics, and a near-vanilla survival experience.
 
+## Mark & Mantle
+
+[![Mark & Mantle - NPC bounty hunting for Minecraft](assets/mam.png)](https://github.com/iruixos/Mark-Mantle)
+
+**Mark & Mantle** adds a bounty hunters’ guild to Minecraft. Players pick a contract at a guild hall, follow a map into the wilderness and return with a story for the guild journal.
+
+**[View Mark & Mantle on GitHub](https://github.com/iruixos/Mark-Mantle)**
+
 ## Nexora
 
 [![Nexora — Minecraft portal network plugin](assets/nexora.png)](https://github.com/iruixos/Nexora)
