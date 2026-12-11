@@ -1,6 +1,6 @@
 # iruixos
 
-Minecraft server plugins focused on practical quality-of-life improvements, thoughtful gameplay mechanics, and a near-vanilla survival experience. I also build Vocum, a microphone noise filter for Linux.
+Minecraft server plugins focused on practical quality-of-life improvements, thoughtful gameplay mechanics, and a near-vanilla survival experience. I also build two Linux desktop tools, Vocum for filtering microphone noise and LinkWatch for monitoring network connections.
 
 <table>
   <tbody>
@@ -39,7 +39,10 @@ Minecraft server plugins focused on practical quality-of-life improvements, thou
         <a href="https://github.com/iruixos/Vocum"><img src="assets/vocum-icon.webp" width="192" height="192" alt=""><br><strong>Vocum</strong></a>
         <p>Filter microphone noise locally on an NVIDIA GPU. Use the resulting virtual microphone in calls, streams, and recordings on Linux.</p>
       </td>
-      <td></td>
+      <td width="50%" align="center" valign="middle">
+        <a href="https://github.com/iruixos/LinkWatch"><img src="assets/linkwatch-icon.webp" width="192" height="192" alt=""><br><strong>LinkWatch</strong></a>
+        <p>Track Ethernet and Wi-Fi dropouts on Linux, see how long they last, and watch local and Internet traffic separately.</p>
+      </td>
     </tr>
   </tbody>
 </table>
